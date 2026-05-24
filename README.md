@@ -41,3 +41,12 @@ Endpoint: `/api/LoadUsersFromGraph`
 1. Use the TokenCredential to get an access token for the Microsoft Graph API.
 1. Use the access token to call the Microsoft Graph API and get a list of users.
 1. Return the list of users as a JSON response.
+
+### LoadUsersFromGraphWithClient
+
+Endpoint: `/api/LoadUsersFromGraphWithClient`
+
+1. Get GraphServiceClient from dependency injection.
+1. Call users.GetAsync() to get a list of users from the Microsoft Graph API.
+1. Return the list of users as a JSON response.
+

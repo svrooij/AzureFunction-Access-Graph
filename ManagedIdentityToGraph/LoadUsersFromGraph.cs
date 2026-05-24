@@ -36,7 +36,7 @@ public class LoadUsersFromGraph
         // Get a Token for Microsoft Graph API using the injected TokenCredential. The scope is set to "https://graph.microsoft.com/.default" to request an access token for Microsoft Graph.
         var tokenResponse = await _tokenCredential.GetTokenAsync(new TokenRequestContext(new[] { "https://graph.microsoft.com/.default" }), executionContext.CancellationToken);
 
-        var graphRequest = new HttpRequestMessage(HttpMethod.Get, "https://graph.microsoft.com/v1.0/users?$select=id,displayName,mail&$top=10");
+        var graphRequest = new HttpRequestMessage(HttpMethod.Get, "https://graph.microsoft.com/v1.0/users?$select=id,displayName&$top=10");
         graphRequest.Headers.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", tokenResponse.Token);
 
         var graphResponse = await _httpClient.SendAsync(graphRequest, executionContext.CancellationToken);
@@ -49,7 +49,6 @@ public class LoadUsersFromGraph
     {
         public string? Id { get; set; }
         public string? DisplayName { get; set; }
-        public string? Mail { get; set; }
     }
 
     public class GraphUsersResponse
