@@ -1,3 +1,9 @@
 <Solution>
+  <Folder Name="/infra/">
+    <File Path="infra/main.bicep" />
+  </Folder>
+  <Folder Name="/scripts/">
+    <File Path="scripts/CreateInfraAndSetAccess.ps1" />
+  </Folder>
   <Project Path="ManagedIdentityToGraph/ManagedIdentityToGraph.csproj" />
 </Solution>
