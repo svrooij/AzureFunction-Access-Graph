@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "ManagedIdentityToGraph": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7153"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "containerRunArguments": "--init",
+      "httpPort": 33149,
+      "useSSL": false
+    }
+  }
+}
